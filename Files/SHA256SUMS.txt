@@ -1,0 +1,2 @@
+a7d86a88aa1bc067b129fcddc420e253df1bc0e42eebc168d5d7915cf42db106  Sound-Processor-AutoEQ-v1.0.0.zip
+6dcd2f445207d9d08d316dc781379e4cb2eff671d5a7aa4dbd8576abaded4563  autoeq-manifest.json

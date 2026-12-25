@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.0.0",
+  "tag": "autoeq-profiles-v1.0.0",
+  "autoEqProfileCount": 8850,
+  "opraProfileCount": 48,
+  "profileCount": 8898,
+  "downloadUrl": "https://github.com/DSDPCM/Downloads/releases/download/autoeq-profiles-v1.0.0/Sound-Processor-AutoEQ-v1.0.0.zip",
+  "bytes": 1590633,
+  "sha256": "a7d86a88aa1bc067b129fcddc420e253df1bc0e42eebc168d5d7915cf42db106",
+  "files": {
+    "AutoEQ-Catalog.json": {
+      "bytes": 3505324,
+      "sha256": "da27fe4648ed7ff0ae5a85003f59a61347b3ec5e16134a81c2efe451d4008ee5"
+    },
+    "profiles.tar.gz": {
+      "bytes": 1038751,
+      "sha256": "6d14b99bbada417983cb572a9eda6df685a6538b094fc34706a73217a4ef4ee2"
+    },
+    "OPRA-Profiles.jsonl": {
+      "bytes": 41441,
+      "sha256": "777811e98823604656fe6fbd2bdaf938fceaaf82632a92c085aa2ecf82650b7b"
+    },
+    "OPRA-Attribution.csv": {
+      "bytes": 26458,
+      "sha256": "591194beef49d8d9a8ddaef1f8846fd3a8240472fe53c648c07914aea3b120b9"
+    },
+    "LICENSE-AutoEq.txt": {
+      "bytes": 1076,
+      "sha256": "a6e96e96a51b5bd7df0b926c325f7cef267064bc4b3c013a61a7565521a6a77a"
+    },
+    "LICENSE-OPRA.txt": {
+      "bytes": 944,
+      "sha256": "7abb2928e11b3f8aba9379af428d3aabc0bc10c920d1223a573eea6d571b67ce"
+    },
+    "README.md": {
+      "bytes": 740,
+      "sha256": "9544f68a2ad2b88774a39e50f7f03da37f56191d38fdf58856b87c26f2f73511"
+    }
+  }
+}
