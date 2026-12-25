@@ -16,3 +16,9 @@
 - [OPRA 원본 스냅샷](https://github.com/opra-project/OPRA/tree/65bd1a0bb05c81f56f26cece3bb63324c730a5f5)
 - [매니페스트](../Files/autoeq-manifest.json)
 - [SHA-256 목록](../Files/SHA256SUMS.txt)
+
+## 공개 다운로드 확인
+
+인증 정보 없이 릴리즈의 ZIP, 매니페스트, SHA-256 목록을 다운로드해 모두 HTTP 200을 확인했습니다. 고정 태그의 매니페스트와 최신 릴리즈 매니페스트는 바이트 단위로 같습니다. 다운로드한 ZIP 및 매니페스트의 SHA-256은 게시 전 원본과 일치합니다.
+
+공개 URL에서 받은 ZIP을 풀어 Sound-Processor 로더로 재검증했습니다. PEQ 8,898개와 OPRA FP64 시험 192건이 모두 통과했습니다. 이 결과는 공개 다운로드와 데이터 호환성을 확인한 것입니다. STEP 5 앱 자동 설치, 운영 서명, 장애 복구는 구현본에서 별도로 검증합니다.
