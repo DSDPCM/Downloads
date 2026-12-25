@@ -22,3 +22,10 @@
 인증 정보 없이 릴리즈의 ZIP, 매니페스트, SHA-256 목록을 다운로드해 모두 HTTP 200을 확인했습니다. 고정 태그의 매니페스트와 최신 릴리즈 매니페스트는 바이트 단위로 같습니다. 다운로드한 ZIP 및 매니페스트의 SHA-256은 게시 전 원본과 일치합니다.
 
 공개 URL에서 받은 ZIP을 풀어 Sound-Processor 로더로 재검증했습니다. PEQ 8,898개와 OPRA FP64 시험 192건이 모두 통과했습니다. 이 결과는 공개 다운로드와 데이터 호환성을 확인한 것입니다. STEP 5 앱 자동 설치, 운영 서명, 장애 복구는 구현본에서 별도로 검증합니다.
+
+## 운영 매니페스트 서명
+
+기존 v1.0.0 ZIP과 매니페스트 원본을 그대로 유지하고 [분리 서명](https://github.com/DSDPCM/Downloads/releases/download/autoeq-profiles-v1.0.0/autoeq-manifest.json.sig)을 추가했습니다. 인증 없이 최신 릴리즈에서 매니페스트와 384바이트 서명을 받아 RSA-PSS SHA-256 검증을 통과했습니다.
+
+- 운영 공개키 DER SHA-256: `A3E18550639A797066499DAA21309519465C8AF050856AE7B490B5290AABA89B`
+- 분리 서명 SHA-256: `4C13C01FC2CA91605CF0F2A5A62BF69729B8B1A9D45AF7B8D5EB40DBA18D1B80`
